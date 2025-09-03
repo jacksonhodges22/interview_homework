@@ -24,6 +24,7 @@ export class Logger {
     this.client = client;
   }
 
+  // updated for ticket 4
   info(message: string, meta?: object) {
     this.winston.info(message, {
       requestId: this.requestId,
@@ -32,6 +33,7 @@ export class Logger {
     });
   }
 
+  // updated for ticket 4
   error(message: string, meta?: object) {
     this.winston.error(message, {
       requestId: this.requestId,
@@ -40,6 +42,7 @@ export class Logger {
     });
   }
 
+  // updated for ticket 4
   warn(message: string, meta?: object) {
     this.winston.warn(message, {
       requestId: this.requestId,
