@@ -48,7 +48,7 @@ export const createAddress = (_: any, args: CreateAddressArgs, context: any): Ad
     return address;
   } catch (error) {
     context.logger.error('createAddress', {'ERROR': 'Error creating address'});
-    throw new GraphQLError('Error creating address in createAddress resolver');
+    throw new GraphQLError('Address already exists for given username');
   }
 }
 
