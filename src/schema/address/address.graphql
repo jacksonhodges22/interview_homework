@@ -1,0 +1,7 @@
+type Address {
+  street: String
+  city: String
+  zipcode: String
+  # added state field (task 1)
+  state: String
+}

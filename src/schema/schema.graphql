@@ -1,0 +1,18 @@
+type Query {
+  address(username: String!): Address
+}
+
+# Ticket 2 (add new mutation)
+# will accept username and address creation input as required fields
+# define input type for AddressInput
+
+input AddressInput {
+  street: String
+  city: String
+  zipcode: String
+  state: String
+}
+
+type Mutation {
+  createAddress(username: String!, input: AddressInput!): Address
+}
